@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unread Messages Notification</title>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background-color: #f8faf0;
+      font-family: Arial, sans-serif;
+    "
+  >
+    <div
+      style="
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+      "
+    >
+      <!-- Greeting -->
+      <p style="font-size: 16px; color: #333333; margin-bottom: 16px">
+        Hello ${user.fullName},
+      </p>
+
+      <!-- Notification Message -->
+      <p
+        style="
+          font-size: 16px;
+          color: #333333;
+          margin-bottom: 16px;
+          line-height: 1.5;
+        "
+      >
+        You have
+        <strong style="color: #000000"> ${unreadCount} </strong> unread
+        message(s)
+        <strong style="color: #000000"> ${unreadCount > 1 ? 's' : ''} </strong>
+        waiting for you on
+        <span style="color: #4c9e22; font-weight: 600">Skill4Skill</span>!
+      </p>
+
+      <!-- Call to Action -->
+      <p style="font-size: 16px; color: #333333; margin-bottom: 20px">
+        To read them and stay connected, please log in to your account:
+      </p>
+
+      <div style="text-align: center; margin-bottom: 24px; width: 85%">
+        <a
+          href="${link}"
+          style="
+            background-color: #4c9e22;
+            color: #ffffff;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 16px;
+            width: 100%;
+            display: block;
+            text-align: center;
+          "
+        >
+          View Message(s) Now
+        </a>
+      </div>
+
+      <!-- Follow-up -->
+      <p style="font-size: 16px; color: #333333; margin-bottom: 16px">
+        Don't miss out on potential opportunities!
+      </p>
+
+      <p style="font-size: 16px; color: #333333; margin-bottom: 4px">
+        Best regards,
+      </p>
+      <p style="font-size: 16px; color: #333333; margin-bottom: 24px">
+        The Skill4Skill Team
+      </p>
+
+      <!-- Support Info -->
+      <p style="font-size: 14px; color: #555555; line-height: 1.5">
+        Need help? Contact us at
+        <a
+          href="mailto:support@skill4skill.ca"
+          style="color: #4c9e22; text-decoration: underline; font-weight: bold"
+        >
+          support@skill4skill.ca </a
+        >.
+      </p>
+    </div>
+  </body>
+</html>
